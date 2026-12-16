@@ -39,6 +39,6 @@ You can choose to purchase this or just wire it up by referencing the schematic
 It's just a wired-up SD card reader and amplifier to the Xiao on one side  
 and the other trophy carries the buck and power source as well as another amplifier for its own speaker  
 
-#Make it your own
+# Make it your own  
 It's now in my design but you could add your own to the model and just keeping the mechanism.   
 Hope you like it :)  
