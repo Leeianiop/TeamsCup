@@ -18,7 +18,7 @@ This idea came to me when my friends wanted a trophy for their mini badminton le
 9. 7.4v battery - power yes
 10. Capacitor 470uf - smooth out current yes  
 
-#CAD
+# CAD
 To assemble, you will need M3 screws x60mm and m3 nuts    
 1.  Assemble from the inner ring first towards the out   
     screw in the screws as pointed to by the red arrows and place nuts in the yellow-highlighted area   
@@ -32,7 +32,7 @@ To assemble, you will need M3 screws x60mm and m3 nuts
 5. Screw in the bottom lid, and you're done
 Check the STEP file for the final design  
 
-#PCB 
+# PCB 
 ![TeamsCup](imagestc/6.png)   
 ![TeamsCup](imagestc/7.png)   
 You can choose to purchase this or just wire it up by referencing the schematic  
