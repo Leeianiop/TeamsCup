@@ -10,7 +10,7 @@ This idea came to me when my friends wanted a trophy for their mini badminton le
 1. 3d print all files  
 2. M3x60 mm screw (6)  - making the spinning mechanism  
 3. M3 x 10 mm screw (6)  - bolting down the lid and stand  
-4. Square Speakers 8 ohm (2)  - for audio in both trophies  
+4. Square Speakers 4 ohm (2)  - for audio in both trophies  
 5. MAX98357AMP (2)  - for audio in both trophies  
 6. ESP Xiao S3 Board  - microcontroller :))  
 7. SD Card Reader - place your mp3 file in an SD card and put it here (the code is for reading hifa.mp3)  
