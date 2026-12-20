@@ -1,0 +1,12 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+BATTERY,AMASS_XT60-F_1x02_P7.20mm_Vertical,AMASS_XT60-F_1x02_P7.20mm_Vertical,198.5,-75.1,180,top
+C1,C_Polarized,CP_Radial_D10.0mm_P3.50mm,176,-73,-90,top
+J1,Power in,PinHeader_1x02_P2.54mm_Horizontal,144.115,-76.725,0,top
+J2,Power out,PinSocket_1x02_P2.54mm_Horizontal,168.9,-76.7,0,top
+J4,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Horizontal,144.115,-88.46,0,top
+J5,Pin in,PinSocket_1x03_P2.54mm_Horizontal,168.9,-88.45,0,top
+J6,Conn_01x07_Socket,PinSocket_1x07_P2.54mm_Vertical,120,-76.92,0,top
+J6,Conn_01x07_Socket,PinSocket_1x07_P2.54mm_Vertical,135,-77,0,top
+J7,Conn_01x07_Socket,PinSocket_1x07_P2.54mm_Horizontal,110.9,-76.85,0,top
+J7,Conn_01x07_Socket,PinSocket_1x07_P2.54mm_Horizontal,178.1,-97.65,180,top
+J11,Conn_01x06_Socket,PinSocket_1x06_P2.54mm_Horizontal,87.9,-77.625,0,top
