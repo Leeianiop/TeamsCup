@@ -13,10 +13,11 @@ This idea came to me when my friends wanted a trophy for their mini badminton le
 4. Square Speakers 4 ohm (2)  - for audio in both trophies  
 5. MAX98357AMP (2)  - for audio in both trophies  
 6. ESP Xiao S3 Board  - microcontroller :))  
-7. SD Card Reader - place your mp3 file in an SD card and put it here (the code is for reading hifa.mp3)  
-8. LM2596 Buck converter - Stepping down 7.4 to 5v   
-9. 7.4v battery - power yes
-10. Capacitor 470uf - smooth out current yes  
+7. SD Card Reader - place your mp3 file in an SD card and put it here (the code is for reading hifa.mp3)
+8. Micro SD card - Store hifa.mp3 here and slot in sd card reader
+9. LM2596 Buck converter - Stepping down 7.4 to 5v   
+10. 7.4v battery - power yes
+11. Capacitor 470uf - smooth out current yes  
 
 # CAD
 To assemble, you will need M3 screws x60mm and m3 nuts    
