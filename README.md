@@ -8,16 +8,17 @@ This idea came to me when my friends wanted a trophy for their mini badminton le
 
 # Materials
 1. 3d print all files  
-2. M3x60 mm screw (6)  - making the spinning mechanism  
-3. M3 x 10 mm screw (6)  - bolting down the lid and stand  
-4. Square Speakers 4 ohm (2)  - for audio in both trophies  
-5. MAX98357AMP (2)  - for audio in both trophies  
-6. ESP Xiao S3 Board  - microcontroller :))  
-7. SD Card Reader - place your mp3 file in an SD card and put it here (the code is for reading hifa.mp3)
-8. Micro SD card - Store hifa.mp3 here and slot in sd card reader
-9. LM2596 Buck converter - Stepping down 7.4 to 5v   
-10. 7.4v battery - power yes
-11. Capacitor 470uf - smooth out current yes  
+2. M3x60 mm screw (6)  - making the spinning mechanism
+3. M3 Nuts (4) - Locking in the mechanisms (M3x60mm screws)
+4. M3 x 10 mm screw (6)  - bolting down the lid and stand  
+5. Square Speakers 4 ohm (2)  - for audio in both trophies  
+6. MAX98357AMP (2)  - for audio in both trophies  
+7. ESP Xiao S3 Board  - microcontroller :))  
+8. SD Card Reader - place your mp3 file in an SD card and put it here (the code is for reading hifa.mp3)
+9. Micro SD card - Store hifa.mp3 here and slot in sd card reader
+10. LM2596 Buck converter - Stepping down 7.4 to 5v   
+11. 7.4v battery - power yes
+12. Capacitor 470uf - smooth out current yes  
 
 # CAD
 To assemble, you will need M3 screws x60mm and m3 nuts    
