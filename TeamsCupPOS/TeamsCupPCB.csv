@@ -1,0 +1,10 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"BATTERY";"AMASS_XT60-F_1x02_P7.20mm_Vertical";1;"AMASS_XT60-F_1x02_P7.20mm_Vertical";;;
+2;"C1";"CP_Radial_D10.0mm_P3.50mm";1;"C_Polarized";;;
+3;"J1";"PinHeader_1x02_P2.54mm_Horizontal";1;"Power in";;;
+4;"J2";"PinSocket_1x02_P2.54mm_Horizontal";1;"Power out";;;
+5;"J4";"PinHeader_1x03_P2.54mm_Horizontal";1;"Conn_01x03_Pin";;;
+6;"J5";"PinSocket_1x03_P2.54mm_Horizontal";1;"Pin in";;;
+7;"J6, J6";"PinSocket_1x07_P2.54mm_Vertical";2;"Conn_01x07_Socket";;;
+8;"J7, J7";"PinSocket_1x07_P2.54mm_Horizontal";2;"Conn_01x07_Socket";;;
+9;"J11";"PinSocket_1x06_P2.54mm_Horizontal";1;"Conn_01x06_Socket";;;
