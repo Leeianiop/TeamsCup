@@ -1,0 +1,15 @@
+Components,Description/Remarks,,Link,Unit Price (USD),Quantity,Total (USD)
+SEEDXIAOS3,Microcontroller to be placed on PCB,,https://www.lazada.com.my/products/seeed-studio-xiao-esp32-c3c6s3-optional-mini-development-board-module-24ghz-wifible-50for-arduino-iot-intelligent-system-i4743674008-s26682791137.html?,13.73,1,13.73
+MAX98357Amp,Amplifier for speakers to be placed on PCB,,https://www.lazada.com.my//products/i4826031585-s27348421411.html?spm=a2o42.cart.0.0.22c449fbApjeEP&urlFlag=true,3.27,2,6.54
+Speakers 4 ohm,Playing the anthem on both sides,,https://www.lazada.com.my//products/i4151232045-s23547423704.html?spm=a2o42.cart.0.0.22c449fbwiFS6y&urlFlag=true,3.63,2,7.26
+SD Card Reader,Reading the MicroSd card,,https://s.lazada.com.my/s.ZDnw3t,1.1,1,1.1
+MicroSD Card 128mb,"Storing the mp3 file, 128mb cuz its just 1 mp3 file for me",,https://s.lazada.com.my/s.ZDnwUm,2.69,1,2.69
+M3X60mm screw,"For locking in the spinning parts on the screw as thier axis (Available to get 10, only 6 needed)",,https://my.shp.ee/vpu3LCN3,0.143,6,0.86
+M3X10mm screw,For locking in the Lid's and the model to the stand's (countersunk) (Available to get 10 only 6 needed),,https://s.lazada.com.my/s.ZDnwa6,0.046,6,0.28
+7.4v Lipo Battery,Powering the circuit,,https://s.lazada.com.my/s.ZDnEAX,6.43,1,6.43
+LM2596s Buck,Stepping down 7.4v to 5v ,,https://s.lazada.com.my/s.ZDnEzM,0.8,1,0.8
+Capacitor 470uf,Smoothing out the power supply to be placed on PCB (Available to get 5 only 1 needed),,https://s.lazada.com.my/s.ZDnEze,0.02,1,0.02
+Silk Gold fillament,3d printing fillament to print the CAD designs,,https://s.lazada.com.my/s.ZDnEBi,17.57,1,17.57
+PCB,It's only available for up to 5pcs so im forced to order 5,,JLCPCB Quote,5.48,1,5.48
+M3 Nuts,For locking in the mechanism ( the m3x60mmm screws),,https://s.lazada.com.my/s.ZDnEAk,0.05,4,0.2
+,,,,,Grand total,62.96
